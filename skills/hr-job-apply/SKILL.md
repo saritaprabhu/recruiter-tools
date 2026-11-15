@@ -1,5 +1,5 @@
 ---
-name: hr-job-apply-sarita
+name: hr-job-apply
 description: Job-hunting assistant for Sarita Prabhu (HR / Talent Acquisition, 2+ yrs, Bengaluru). Finds and shortlists HR Operations, HR Executive, HR Generalist and Talent Acquisition openings in Indiranagar, Bengaluru on Naukri and LinkedIn, scores each against her resume, writes tailored cover notes / recruiter messages / Easy Apply answers, and keeps an application tracker. Use whenever the user mentions Sarita, her resume or CV, applying for HR jobs, Naukri or LinkedIn applications, Indiranagar jobs, HR executive or HR operations roles, recruiter outreach, or wants to "apply fast" or "apply instantly" — even if they only paste a job link or job description.
 ---
 

@@ -1,4 +1,4 @@
-# hr-job-apply-sarita
+# hr-job-apply
 
 A Claude skill that helps with HR job applications in Indiranagar, Bengaluru (HR Operations, HR Executive, Talent Acquisition) on Naukri and LinkedIn.
 
@@ -13,7 +13,7 @@ A Claude skill that helps with HR job applications in Indiranagar, Bengaluru (HR
 - `references/`: profile, search links, fit rubric, templates
 
 ## Install
-Upload `hr-job-apply-sarita.skill` in Claude (Settings, Skills), or zip this folder and upload it.
+Upload `hr-job-apply.skill` in Claude (Settings, Skills), or zip this folder and upload it.
 
 ## Privacy
-`references/profile.md` contains personal details. Keep this repository private.
+`references/profile.md` and `templates.md` have had direct contact details (phone, email, exact address) redacted since this repo is public.
