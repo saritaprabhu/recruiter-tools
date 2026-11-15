@@ -1,6 +1,6 @@
 # hr-job-apply
 
-A Claude skill that helps with HR job applications in Indiranagar, Bengaluru (HR Operations, HR Executive, Talent Acquisition) on Naukri and LinkedIn.
+A Claude skill that helps with HR job applications on platforms like Indeed, Naukri and LinkedIn.
 
 ## What it does
 - Builds search links for Naukri and LinkedIn
