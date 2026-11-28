@@ -1,9 +1,9 @@
 ---
-name: job-description-writer
+name: Talentscribe
 description: Write professional, polished job descriptions (JDs) for open roles. Use this skill any time the user asks to write, draft, create, or improve a job description, job posting, job listing, role posting, or JD — for a specific role, department, or company. Make sure to trigger this whenever the user mentions "job description," "JD," "job posting," "hiring for," "write a role for," or wants help describing an open position, even if they don't give all the details up front. This skill always gathers the required inputs (role, company info, responsibilities, qualifications/expectations, and perks/benefits) before writing, rather than guessing or inventing company details.
 ---
 
-# Job Description Writer
+# Talentsrcibe- Job description 
 
 A skill for producing clear, professional, candidate-friendly job descriptions.
 
