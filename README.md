@@ -8,7 +8,7 @@ A collection of Claude skills for recruiting and job-search workflows.
 |---|---|
 | [`hr-job-apply`](skills/hr-job-apply) | Personal job-hunting assistant: finds HR/TA openings, scores fit, drafts cover notes and screening answers, tracks applications. |
 | [`candidate-shortlister`](skills/candidate-shortlister) | Matches and ranks candidate resumes against a job description, with bias-free scoring and an evidence-based shortlist. |
-| [`job-description-writer`](skills/job-description-writer) | Interviews you for role, company, responsibilities, qualifications and perks, then drafts a polished job description. |
+| [`Talentscribe-Job description`](skills/talentscribe) | Interviews you for role, company, responsibilities, qualifications and perks, then drafts a polished job description. |
 | [`recruiter-sourcing`](skills/recruiter-sourcing) | Turns a resume or JD into a ranked candidate shortlist, using boolean/X-ray search strategies for LinkedIn Recruiter, Naukri Resdex and Indeed Resume Search — never by scraping or auto-login. |
 
 ## Install
